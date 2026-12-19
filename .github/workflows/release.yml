@@ -29,7 +29,7 @@ jobs:
           scripts/check-repository.sh
           scripts/build-release.sh "${GITHUB_REF_NAME}"
       - name: Publish GitHub release
-        uses: softprops/action-gh-release@efb35369e0ad2afab669f228072c1b0d510eae64 # v3.0.3
+        uses: softprops/action-gh-release@76df9a0d4636bcedaa4271df5a97749b18adabf5 # v3.0.6
         with:
           name: KataGo Remote One-Click v0.1.0
           body_path: .github/release-notes/v0.1.0.md
